@@ -1,0 +1,7 @@
+# The upstream lichess-bot clone (created by setup.sh) — contains the venv,
+# downloaded engine binaries, logs, and config.yml which may hold the token.
+lichess-bot/
+
+# Never commit secrets.
+*.token
+.env

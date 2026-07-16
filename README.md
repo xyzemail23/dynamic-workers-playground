@@ -49,6 +49,15 @@ const response = await worker.getEntrypoint().fetch(request);
 
 Console logs from the dynamic worker are captured by `DynamicWorkerTail` (a Tail Worker) and routed through a `LogSession` Durable Object back to the HTTP response.
 
+## Lichess bot
+
+This repo also contains a self-contained Lichess bot setup in
+[`lichess-bot-setup/`](lichess-bot-setup/) — scripts that install
+[lichess-bot](https://github.com/lichess-bot-devs/lichess-bot) with a
+Stockfish engine, upgrade a fresh Lichess account to BOT status, and run it.
+See [`lichess-bot-setup/README.md`](lichess-bot-setup/README.md) for the
+step-by-step guide.
+
 ## Learn more
 
 - [Dynamic Worker Loaders docs](https://developers.cloudflare.com/workers/runtime-apis/bindings/worker-loader/)
