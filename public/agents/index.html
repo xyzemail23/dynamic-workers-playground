@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Agentic AI DB">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+<title>Agentic AI Database</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f2f2f7;
+    --card: #ffffff;
+    --text: #1c1c1e;
+    --text-2: #48484a;
+    --text-3: #8e8e93;
+    --tint: #007aff;
+    --tint-bg: rgba(0, 122, 255, 0.12);
+    --chip-bg: #e4e4e9;
+    --chip-on: #1c1c1e;
+    --chip-on-text: #ffffff;
+    --search-bg: rgba(118, 118, 128, 0.12);
+    --hairline: rgba(60, 60, 67, 0.12);
+    --header-bg: rgba(242, 242, 247, 0.82);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --card: #1c1c1e;
+      --text: #f2f2f7;
+      --text-2: #d1d1d6;
+      --text-3: #8e8e93;
+      --tint: #0a84ff;
+      --tint-bg: rgba(10, 132, 255, 0.18);
+      --chip-bg: #2c2c2e;
+      --chip-on: #f2f2f7;
+      --chip-on-text: #1c1c1e;
+      --search-bg: rgba(118, 118, 128, 0.24);
+      --hairline: rgba(84, 84, 88, 0.5);
+      --header-bg: rgba(0, 0, 0, 0.82);
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #f2f2f7; --card: #ffffff; --text: #1c1c1e; --text-2: #48484a;
+    --text-3: #8e8e93; --tint: #007aff; --tint-bg: rgba(0,122,255,0.12);
+    --chip-bg: #e4e4e9; --chip-on: #1c1c1e; --chip-on-text: #ffffff;
+    --search-bg: rgba(118,118,128,0.12); --hairline: rgba(60,60,67,0.12);
+    --header-bg: rgba(242,242,247,0.82);
+  }
+  :root[data-theme="dark"] {
+    --bg: #000000; --card: #1c1c1e; --text: #f2f2f7; --text-2: #d1d1d6;
+    --text-3: #8e8e93; --tint: #0a84ff; --tint-bg: rgba(10,132,255,0.18);
+    --chip-bg: #2c2c2e; --chip-on: #f2f2f7; --chip-on-text: #1c1c1e;
+    --search-bg: rgba(118,118,128,0.24); --hairline: rgba(84,84,88,0.5);
+    --header-bg: rgba(0,0,0,0.82);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding-bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--header-bg);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-bottom: 0.5px solid var(--hairline);
+    padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
+  }
+  h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.3px; }
+  .subtitle { font-size: 13px; color: var(--text-3); margin-top: 1px; }
+  .search-wrap { position: relative; margin-top: 10px; }
+  .search-wrap svg {
+    position: absolute; left: 10px; top: 50%; transform: translateY(-50%);
+    width: 15px; height: 15px; fill: var(--text-3); pointer-events: none;
+  }
+  #search {
+    width: 100%;
+    font: inherit;
+    font-size: 16px;
+    color: var(--text);
+    background: var(--search-bg);
+    border: none;
+    border-radius: 10px;
+    padding: 8px 34px 8px 32px;
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  #search::placeholder { color: var(--text-3); }
+  #clear {
+    position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+    border: none; background: none; color: var(--text-3);
+    font-size: 17px; padding: 4px 6px; display: none; cursor: pointer;
+  }
+  .chips {
+    display: flex; gap: 8px; overflow-x: auto; margin: 10px -16px 0;
+    padding: 0 16px 2px;
+    scrollbar-width: none;
+  }
+  .chips::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: 0 0 auto;
+    font: inherit; font-size: 14px; font-weight: 500;
+    color: var(--text);
+    background: var(--chip-bg);
+    border: none; border-radius: 100px;
+    padding: 6px 13px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .chip[aria-pressed="true"] { background: var(--chip-on); color: var(--chip-on-text); }
+  .chip .n { opacity: 0.55; font-weight: 400; margin-left: 3px; }
+  #list { padding: 12px 16px 0; max-width: 640px; margin: 0 auto; }
+  .card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 14px 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  }
+  .card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+  .name { font-size: 16px; font-weight: 600; letter-spacing: -0.2px; }
+  .cat {
+    display: inline-block;
+    font-size: 11px; font-weight: 600;
+    color: var(--tint);
+    background: var(--tint-bg);
+    border-radius: 6px;
+    padding: 2.5px 7px;
+    margin-top: 6px;
+  }
+  .desc { font-size: 14px; line-height: 1.45; color: var(--text-2); margin-top: 7px; }
+  .site {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 14px; font-weight: 500;
+    color: var(--tint); text-decoration: none;
+    margin-top: 9px;
+    word-break: break-all;
+  }
+  .empty { text-align: center; color: var(--text-3); font-size: 15px; padding: 48px 24px; }
+  #shown-count { text-align: center; font-size: 12px; color: var(--text-3); padding: 14px 0 4px; }
+</style>
+</head>
+<body>
+<header class="header">
+  <h1>Agentic AI Database</h1>
+  <div class="subtitle" id="subtitle">Loading…</div>
+  <div class="search-wrap">
+    <svg viewBox="0 0 16 16"><path d="M11.7 10.3a6.5 6.5 0 1 0-1.4 1.4l3 3a1 1 0 0 0 1.4-1.4l-3-3ZM7 11.5a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9Z"/></svg>
+    <input id="search" type="search" placeholder="Search companies, services…" autocomplete="off" autocorrect="off" autocapitalize="none">
+    <button id="clear" aria-label="Clear search">✕</button>
+  </div>
+  <div class="chips" id="chips"></div>
+</header>
+<main>
+  <div id="list"></div>
+  <div id="shown-count"></div>
+</main>
+<script>
+(function () {
+  var GROUP_ORDER = ["Coding", "Harnesses & Fleet Control", "Frameworks & Swarms",
+    "Enterprise Platforms", "Autonomous Agents", "Infrastructure",
+    "Observability & Evals", "Sales & Support", "Voice Agents",
+    "Security Agents", "Vertical Agents", "Decentralized", "Other"];
+  var records = [];
+  var activeGroup = "All";
+  var query = "";
+
+  var listEl = document.getElementById("list");
+  var chipsEl = document.getElementById("chips");
+  var searchEl = document.getElementById("search");
+  var clearEl = document.getElementById("clear");
+  var subtitleEl = document.getElementById("subtitle");
+  var shownEl = document.getElementById("shown-count");
+
+  function esc(s) {
+    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function hostOf(url) {
+    try { return new URL(url).host.replace(/^www\./, ""); } catch (e) { return url; }
+  }
+
+  function renderChips() {
+    var counts = {};
+    records.forEach(function (r) { counts[r.group] = (counts[r.group] || 0) + 1; });
+    var groups = ["All"].concat(GROUP_ORDER.filter(function (g) { return counts[g]; }));
+    chipsEl.innerHTML = groups.map(function (g) {
+      var n = g === "All" ? records.length : counts[g];
+      return '<button class="chip" data-group="' + esc(g) + '" aria-pressed="' +
+        (g === activeGroup) + '">' + esc(g) + '<span class="n">' + n + "</span></button>";
+    }).join("");
+  }
+
+  function matches(r) {
+    if (activeGroup !== "All" && r.group !== activeGroup) return false;
+    if (!query) return true;
+    return (r.company_name + " " + r.category + " " + r.description + " " + r.website)
+      .toLowerCase().indexOf(query) !== -1;
+  }
+
+  function render() {
+    var shown = records.filter(matches);
+    if (!shown.length) {
+      listEl.innerHTML = '<div class="empty">No matching systems.<br>Try a different search or filter.</div>';
+      shownEl.textContent = "";
+      return;
+    }
+    listEl.innerHTML = shown.map(function (r) {
+      return '<article class="card">' +
+        '<div class="card-top"><div class="name">' + esc(r.company_name) + "</div></div>" +
+        '<span class="cat">' + esc(r.category) + "</span>" +
+        '<p class="desc">' + esc(r.description) + "</p>" +
+        '<a class="site" href="' + esc(r.website) + '" target="_blank" rel="noopener noreferrer">' +
+        esc(hostOf(r.website)) + " ↗</a>" +
+        "</article>";
+    }).join("");
+    shownEl.textContent = shown.length === records.length
+      ? records.length + " systems"
+      : shown.length + " of " + records.length + " systems";
+  }
+
+  chipsEl.addEventListener("click", function (e) {
+    var chip = e.target.closest(".chip");
+    if (!chip) return;
+    activeGroup = chip.dataset.group;
+    renderChips();
+    render();
+  });
+
+  searchEl.addEventListener("input", function () {
+    query = searchEl.value.trim().toLowerCase();
+    clearEl.style.display = query ? "block" : "none";
+    render();
+  });
+
+  clearEl.addEventListener("click", function () {
+    searchEl.value = "";
+    query = "";
+    clearEl.style.display = "none";
+    render();
+    searchEl.focus();
+  });
+
+  function boot(data) {
+    records = data.records;
+    subtitleEl.textContent = records.length + " agentic AI systems, swarms & harnesses";
+    renderChips();
+    render();
+  }
+
+  if (window.__DATA__) {
+    boot(window.__DATA__);
+  } else {
+    fetch("./data.json")
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(boot)
+      .catch(function (err) {
+        subtitleEl.textContent = "Failed to load data";
+        listEl.innerHTML = '<div class="empty">Could not load data.json (' + esc(String(err.message || err)) + ")</div>";
+      });
+  }
+})();
+</script>
+</body>
+</html>

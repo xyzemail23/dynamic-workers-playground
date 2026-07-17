@@ -1,0 +1,1649 @@
+{
+ "records": [
+  {
+   "company_name": "Cognition AI",
+   "website": "https://cognition.ai",
+   "category": "Autonomous coding agent",
+   "description": "Maker of Devin, the fully autonomous AI software engineer that plans tasks, writes code, runs tests, debugs, and opens pull requests in its own cloud sandbox; also owns the Windsurf agentic IDE.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "OpenAI (Codex)",
+   "website": "https://openai.com/codex",
+   "category": "Autonomous coding agent",
+   "description": "Cloud-based autonomous software engineering agent that reads codebases, implements features, fixes bugs, runs tests in sandboxes, and opens pull requests; available via web, IDE, and the open-source Codex CLI harness.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Anthropic (Claude Code)",
+   "website": "https://claude.com/product/claude-code",
+   "category": "Coding agent + harness",
+   "description": "Terminal-first agentic coding harness powered by Claude models; runs autonomous multi-step engineering work locally or in remote cloud sessions, supports subagents, hooks, and the Model Context Protocol (MCP) for tool integration.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Anthropic (Claude Agent SDK)",
+   "website": "https://docs.claude.com/en/api/agent-sdk/overview",
+   "category": "Agent harness / SDK",
+   "description": "SDK exposing the same harness that powers Claude Code so developers can build their own autonomous agents and agentic workers with tool use, permissions, subagents, and MCP connectivity.",
+   "group": "Harnesses & Fleet Control"
+  },
+  {
+   "company_name": "Google (Jules)",
+   "website": "https://jules.google",
+   "category": "Autonomous coding agent",
+   "description": "Google's asynchronous coding agent that clones a repository, works in a sandboxed cloud VM, completes the task autonomously, and presents diffs and pull requests for human review.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Google (Gemini CLI)",
+   "website": "https://github.com/google-gemini/gemini-cli",
+   "category": "Coding agent harness (CLI)",
+   "description": "Open-source terminal agent harness for Gemini models with ReAct-style tool loops, MCP support, and extensions; used to drive agentic coding and automation from the command line.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Google (Antigravity)",
+   "website": "https://antigravity.google",
+   "category": "Agentic IDE / agent manager",
+   "description": "Agent-first development platform where multiple coding agents work autonomously across editor, terminal, and browser, with a manager surface for supervising parallel agent tasks.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "GitHub (Copilot coding agent)",
+   "website": "https://github.com/features/copilot",
+   "category": "Autonomous coding agent",
+   "description": "Assign GitHub issues to Copilot and an autonomous agent works in a GitHub Actions sandbox, iterates on code, and opens a draft pull request; includes agent mode in VS Code.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Factory AI",
+   "website": "https://factory.ai",
+   "category": "Autonomous coding agent platform",
+   "description": "Enterprise platform of software development Droids - autonomous agents for coding, code review, incident response, and migrations - controllable from Slack, browser, CLI, and CI.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "All Hands AI (OpenHands)",
+   "website": "https://all-hands.dev",
+   "category": "Coding agent + control plane",
+   "description": "Open-source autonomous software development agent (formerly OpenDevin) plus the OpenHands Agent Control Plane for orchestrating, governing, and observing fleets of software agents.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Cursor (Anysphere)",
+   "website": "https://cursor.com",
+   "category": "Agentic IDE + background agents",
+   "description": "AI-native code editor with agent mode and cloud Background Agents that autonomously execute multi-file coding tasks, run commands, and hand back diffs or pull requests.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Windsurf",
+   "website": "https://windsurf.com",
+   "category": "Agentic IDE",
+   "description": "Agentic IDE built around Cascade, an agent that autonomously chains together edits, terminal commands, and context retrieval to complete engineering tasks.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Replit",
+   "website": "https://replit.com",
+   "category": "Autonomous coding agent",
+   "description": "Replit Agent builds, tests, and deploys full applications from natural-language prompts inside cloud workspaces, including extended autonomous runs with testing and self-correction.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Sourcegraph (Amp)",
+   "website": "https://sourcegraph.com",
+   "category": "Coding agent harness",
+   "description": "Amp is Sourcegraph's frontier agentic coding tool (CLI and editor extension) for autonomous multi-step coding; builds on Sourcegraph's code intelligence platform.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Qodo",
+   "website": "https://qodo.ai",
+   "category": "Coding agents (quality)",
+   "description": "Agentic code integrity platform with specialized agents (Qodo Gen, Qodo Merge, Qodo Cover) for code generation, pull-request review, and automated test coverage.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Augment Code",
+   "website": "https://augmentcode.com",
+   "category": "Autonomous coding agent",
+   "description": "AI coding platform with local and remote autonomous agents backed by a deep context engine for large production codebases.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Poolside",
+   "website": "https://poolside.ai",
+   "category": "Foundation models for coding agents",
+   "description": "Builds frontier models and an enterprise platform purpose-trained for software engineering agents, deployable inside customer VPCs.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Magic",
+   "website": "https://magic.dev",
+   "category": "Foundation models for coding agents",
+   "description": "Frontier AI lab building ultra-long-context models intended to function as autonomous software engineering coworkers.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Sweep AI",
+   "website": "https://sweep.dev",
+   "category": "Autonomous coding agent",
+   "description": "AI junior developer that turns GitHub issues into pull requests, plus a JetBrains plugin for agentic coding.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Codegen",
+   "website": "https://codegen.com",
+   "category": "Autonomous coding agent",
+   "description": "API-first cloud platform of code agents that take tickets from Slack, Linear, or GitHub and autonomously produce pull requests at scale.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Tessl",
+   "website": "https://tessl.io",
+   "category": "Spec-driven agent development",
+   "description": "Platform and framework for spec-centric software development where AI agents build and maintain code from living specifications.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Zencoder",
+   "website": "https://zencoder.ai",
+   "category": "Coding agents",
+   "description": "AI coding and testing agents (Zen Agents) with repo-scale context, CI/CD integration, and custom agent creation for engineering teams.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Lovable",
+   "website": "https://lovable.dev",
+   "category": "App-building agent",
+   "description": "Agentic app builder that turns natural-language prompts into full-stack applications, autonomously writing, fixing, and deploying code.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "StackBlitz (Bolt.new)",
+   "website": "https://bolt.new",
+   "category": "App-building agent",
+   "description": "Browser-based agent that prompts, runs, edits, and deploys full-stack web apps autonomously inside WebContainers.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Vercel (v0)",
+   "website": "https://v0.app",
+   "category": "App-building agent",
+   "description": "Agentic builder that generates and iterates on production React/Next.js applications and UI from natural language.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "JetBrains (Junie)",
+   "website": "https://www.jetbrains.com/junie/",
+   "category": "Autonomous coding agent",
+   "description": "JetBrains' coding agent that autonomously plans and executes multi-step tasks inside IntelliJ-family IDEs.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Amazon (Kiro)",
+   "website": "https://kiro.dev",
+   "category": "Agentic IDE",
+   "description": "AWS-incubated agentic IDE built around spec-driven development, autonomous agent hooks, and steering files for controlling agent behavior.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Amazon Web Services (Bedrock AgentCore)",
+   "website": "https://aws.amazon.com/bedrock/agentcore/",
+   "category": "Agent infrastructure / control plane",
+   "description": "Managed services for deploying and operating autonomous agents at enterprise scale - runtime sandboxes, memory, identity, gateway/tool access, and observability for any agent framework.",
+   "group": "Harnesses & Fleet Control"
+  },
+  {
+   "company_name": "Warp",
+   "website": "https://warp.dev",
+   "category": "Agentic terminal harness",
+   "description": "Agentic development environment where users prompt, steer, and supervise multiple parallel coding agents from a modern terminal.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Ellipsis",
+   "website": "https://ellipsis.dev",
+   "category": "Code review agent",
+   "description": "AI developer agent that automatically reviews pull requests, catches bugs, and can implement fixes on GitHub.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "CodeRabbit",
+   "website": "https://coderabbit.ai",
+   "category": "Code review agent",
+   "description": "AI code review agent that provides context-aware, line-by-line pull request reviews and one-click fixes across git platforms.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Greptile",
+   "website": "https://greptile.com",
+   "category": "Code review agent",
+   "description": "AI agent with full-codebase understanding that reviews pull requests and answers questions about large repositories.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Graphite",
+   "website": "https://graphite.dev",
+   "category": "Code review agent",
+   "description": "Developer platform whose Diamond agent gives immediate AI-powered code review feedback on every pull request.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Aider",
+   "website": "https://aider.chat",
+   "category": "Coding agent harness (CLI)",
+   "description": "Popular open-source terminal pair-programming harness that edits local git repositories with LLMs, applying diffs and committing changes autonomously.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Cline",
+   "website": "https://cline.bot",
+   "category": "Coding agent harness (IDE)",
+   "description": "Open-source autonomous coding agent for VS Code that plans and acts with human-in-the-loop approval, MCP tool support, and browser use.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Roo Code",
+   "website": "https://roocode.com",
+   "category": "Coding agent harness (IDE)",
+   "description": "Open-source VS Code agent (Cline fork) offering multiple specialized agent modes, custom instructions, and autonomous multi-file editing.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Kilo Code",
+   "website": "https://kilocode.ai",
+   "category": "Coding agent harness (IDE)",
+   "description": "Open-source VS Code agentic coding extension combining orchestrator, architect, coder, and debugger agent modes.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Continue",
+   "website": "https://continue.dev",
+   "category": "Coding agent harness",
+   "description": "Open-source platform for building and sharing custom AI coding agents and assistants across IDE, terminal, and CI.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Block (Goose)",
+   "website": "https://block.github.io/goose/",
+   "category": "Agent harness (open source)",
+   "description": "Block's open-source, extensible local AI agent that automates engineering tasks end-to-end with any LLM and MCP-based extensions.",
+   "group": "Harnesses & Fleet Control"
+  },
+  {
+   "company_name": "SST (OpenCode)",
+   "website": "https://opencode.ai",
+   "category": "Coding agent harness (CLI)",
+   "description": "Open-source provider-agnostic terminal coding agent with a client/server architecture, supporting any model behind a shared harness.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Open Interpreter",
+   "website": "https://openinterpreter.com",
+   "category": "Computer-control harness",
+   "description": "Open-source harness that lets LLMs run code locally to control the computer - files, browser, shell - from natural language.",
+   "group": "Harnesses & Fleet Control"
+  },
+  {
+   "company_name": "ByteDance (Trae)",
+   "website": "https://trae.ai",
+   "category": "Agentic IDE",
+   "description": "AI-native IDE with autonomous agent mode (Builder) and multi-agent workflows for end-to-end feature development.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Conductor",
+   "website": "https://conductor.build",
+   "category": "Agent fleet controller",
+   "description": "Mac app that runs and coordinates multiple Claude Code agents in parallel, each in an isolated git workspace, for orchestrating agentic coding workers.",
+   "group": "Harnesses & Fleet Control"
+  },
+  {
+   "company_name": "Terragon Labs",
+   "website": "https://terragonlabs.com",
+   "category": "Agent fleet controller",
+   "description": "Cloud platform for running fleets of background Claude Code agents (Terry) against GitHub repositories from web, mobile, or PR comments.",
+   "group": "Harnesses & Fleet Control"
+  },
+  {
+   "company_name": "Bloop AI (Vibe Kanban)",
+   "website": "https://vibekanban.com",
+   "category": "Agent fleet controller",
+   "description": "Open-source kanban board for orchestrating, reviewing, and switching between multiple coding agents such as Claude Code, Gemini CLI, Codex, and Amp.",
+   "group": "Harnesses & Fleet Control"
+  },
+  {
+   "company_name": "Claude Squad",
+   "website": "https://github.com/smtg-ai/claude-squad",
+   "category": "Agent fleet controller",
+   "description": "Open-source terminal manager that supervises multiple Claude Code, Codex, Gemini, and Aider agents in separate tmux workspaces.",
+   "group": "Harnesses & Fleet Control"
+  },
+  {
+   "company_name": "Imbue (Sculptor)",
+   "website": "https://imbue.com",
+   "category": "Agent fleet controller",
+   "description": "AI research company whose Sculptor product runs teams of Claude Code agents safely in parallel sandboxed containers with live sync to a local editor.",
+   "group": "Harnesses & Fleet Control"
+  },
+  {
+   "company_name": "Omnara",
+   "website": "https://omnara.com",
+   "category": "Agent fleet controller",
+   "description": "Mission-control platform for launching, monitoring, and steering AI agents like Claude Code from web and mobile, with real-time notifications when agents need input.",
+   "group": "Harnesses & Fleet Control"
+  },
+  {
+   "company_name": "Runloop",
+   "website": "https://runloop.ai",
+   "category": "Agent infrastructure (sandboxes)",
+   "description": "Cloud devboxes purpose-built for running autonomous coding agents at scale, with snapshotting, benchmarking, and observability.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "E2B",
+   "website": "https://e2b.dev",
+   "category": "Agent infrastructure (sandboxes)",
+   "description": "Open-source cloud sandboxes providing secure, isolated VM environments where AI agents can execute code, browse, and run tools.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Daytona",
+   "website": "https://daytona.io",
+   "category": "Agent infrastructure (sandboxes)",
+   "description": "Secure, elastic sandbox infrastructure for running AI-generated code and agent workloads with sub-second provisioning.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Modal",
+   "website": "https://modal.com",
+   "category": "Agent infrastructure (compute)",
+   "description": "Serverless compute platform widely used to run agent workloads, sandboxed code execution, and model inference at scale.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "LangChain",
+   "website": "https://langchain.com",
+   "category": "Agent orchestration framework",
+   "description": "Creator of LangGraph, the dominant open-source framework for building stateful multi-agent systems, plus LangSmith for agent observability, evaluation, and deployment.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "CrewAI",
+   "website": "https://crewai.com",
+   "category": "Multi-agent swarm framework",
+   "description": "Open-source framework and enterprise platform for orchestrating role-playing crews of autonomous agents, with an Agent Control Plane for registry, deployment, and inter-crew communication.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Microsoft (Agent Framework / AutoGen / Semantic Kernel)",
+   "website": "https://github.com/microsoft/agent-framework",
+   "category": "Multi-agent swarm framework",
+   "description": "Microsoft's unified open-source framework for building single- and multi-agent systems, merging AutoGen's multi-agent research runtime with Semantic Kernel's enterprise SDK; includes the Magentic-One generalist agent team.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Microsoft (Copilot Studio)",
+   "website": "https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio",
+   "category": "Enterprise agent platform",
+   "description": "Low-code environment for building, deploying, and governing autonomous agents across Microsoft 365 and Azure with 1200+ enterprise connectors and multi-agent orchestration.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "OpenAI (Agents SDK / AgentKit)",
+   "website": "https://openai.com/agent-platform/",
+   "category": "Agent orchestration framework",
+   "description": "OpenAI's production framework and toolkit (successor to the experimental Swarm library) for building multi-agent workflows with handoffs, guardrails, tracing, and an agent builder canvas.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "OpenAI (Operator / ChatGPT agent)",
+   "website": "https://openai.com",
+   "category": "Computer-use agent",
+   "description": "Consumer-facing autonomous agent that operates its own virtual browser and computer to research, fill forms, shop, and complete web tasks end-to-end.",
+   "group": "Autonomous Agents"
+  },
+  {
+   "company_name": "Swarms AI",
+   "website": "https://swarms.ai",
+   "category": "Multi-agent swarm framework",
+   "description": "Enterprise-grade Python framework built specifically for orchestrating swarms of agents - hierarchical, concurrent, sequential, and graph topologies - in production.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "DeepWisdom (MetaGPT / MGX)",
+   "website": "https://deepwisdom.ai",
+   "category": "Multi-agent swarm framework",
+   "description": "Open-source multi-agent framework that simulates a software company - product manager, architect, engineer agents - collaborating to ship software from one prompt.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "CAMEL-AI",
+   "website": "https://camel-ai.org",
+   "category": "Multi-agent swarm framework",
+   "description": "Open-source research community behind CAMEL and OWL, frameworks for communicative role-playing agents and multi-agent task automation.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "SuperAGI",
+   "website": "https://superagi.com",
+   "category": "Multi-agent platform",
+   "description": "Open-source autonomous agent framework that grew into an agentic CRM and business platform with sales, marketing, and support agents.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "AutoGPT (Significant Gravitas)",
+   "website": "https://agpt.co",
+   "category": "Autonomous agent platform",
+   "description": "The project that popularized autonomous LLM agents in 2023; now a low-code platform for building, deploying, and running continuous AI agent workflows.",
+   "group": "Autonomous Agents"
+  },
+  {
+   "company_name": "BabyAGI",
+   "website": "https://github.com/yoheinakajima/babyagi",
+   "category": "Autonomous agent framework",
+   "description": "Influential minimalist task-driven autonomous agent loop by Yohei Nakajima that spawned a family of self-building agent experiments.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Reworkd (AgentGPT)",
+   "website": "https://reworkd.ai",
+   "category": "Autonomous agent platform",
+   "description": "Created AgentGPT, the browser-based autonomous agent playground; now builds Ghost, agents for large-scale web data extraction.",
+   "group": "Autonomous Agents"
+  },
+  {
+   "company_name": "Hugging Face (smolagents)",
+   "website": "https://huggingface.co",
+   "category": "Agent framework",
+   "description": "Open-source minimalist library for building code-acting agents, plus hosted agent tooling and the largest hub of open models agents are built on.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Agno",
+   "website": "https://agno.com",
+   "category": "Multi-agent framework",
+   "description": "High-performance Python framework (formerly Phidata) and runtime (AgentOS) for building multi-agent systems with memory, knowledge, and human-in-the-loop control.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Letta",
+   "website": "https://letta.com",
+   "category": "Agent framework (memory)",
+   "description": "Platform from the MemGPT creators for building stateful agents with self-editing long-term memory that persist across sessions.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "LlamaIndex",
+   "website": "https://llamaindex.ai",
+   "category": "Agent framework",
+   "description": "Open-source framework and cloud platform for building knowledge agents and multi-agent workflows over enterprise data.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "deepset (Haystack)",
+   "website": "https://deepset.ai",
+   "category": "Agent framework",
+   "description": "Open-source AI orchestration framework with agent and tool-calling primitives, plus an enterprise studio for compound AI systems.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Griptape",
+   "website": "https://griptape.ai",
+   "category": "Agent framework",
+   "description": "Python framework and cloud for building agent pipelines and workflows with off-prompt data handling for security.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Mastra",
+   "website": "https://mastra.ai",
+   "category": "Agent framework (TypeScript)",
+   "description": "Open-source TypeScript framework from the Gatsby team for building agents with workflows, RAG, memory, and evals.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Pydantic AI",
+   "website": "https://ai.pydantic.dev",
+   "category": "Agent framework",
+   "description": "Type-safe Python agent framework from the Pydantic team bringing validation, dependency injection, and durable execution to production agents.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "DSPy",
+   "website": "https://dspy.ai",
+   "category": "Agent programming framework",
+   "description": "Stanford-born declarative framework for programming - not prompting - LLM pipelines and agents, with automatic prompt optimization.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Eliza Labs (elizaOS)",
+   "website": "https://elizaos.ai",
+   "category": "Multi-agent swarm framework",
+   "description": "Open-source TypeScript operating system for autonomous agent swarms, widely used for social and on-chain agents.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "OpenBMB (ChatDev / XAgent / AgentVerse)",
+   "website": "https://github.com/OpenBMB",
+   "category": "Multi-agent swarm research",
+   "description": "Open-source lab behind ChatDev (a virtual software company of collaborating agents), XAgent, and AgentVerse for simulating agent societies.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Altera",
+   "website": "https://altera.al",
+   "category": "Agent swarm research",
+   "description": "Builds digital humans and ran Project Sid, simulations of 1000+ autonomous agents forming societies, economies, and governments in Minecraft.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Sakana AI",
+   "website": "https://sakana.ai",
+   "category": "Research agents",
+   "description": "Tokyo-based lab behind The AI Scientist, an agent system that autonomously generates hypotheses, runs experiments, and writes research papers.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "FutureHouse",
+   "website": "https://futurehouse.org",
+   "category": "Research agents",
+   "description": "Nonprofit lab building superintelligent scientific agents (Crow, Falcon, Owl, Phoenix, Robin) for automated literature review and discovery in biology.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Elicit",
+   "website": "https://elicit.com",
+   "category": "Research agent",
+   "description": "AI research assistant that autonomously searches, screens, and synthesizes scientific literature into systematic reviews.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Lila Sciences",
+   "website": "https://lila.ai",
+   "category": "Research agents",
+   "description": "Flagship Pioneering company building scientific superintelligence - AI agents driving autonomous experimentation in self-driving laboratories.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Temporal",
+   "website": "https://temporal.io",
+   "category": "Durable execution harness",
+   "description": "Durable execution platform widely adopted as the reliability backbone for long-running agentic workflows and multi-agent orchestration.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Inngest (AgentKit)",
+   "website": "https://inngest.com",
+   "category": "Durable execution harness",
+   "description": "Event-driven durable execution platform with AgentKit, a TypeScript framework for deploying reliable multi-agent networks.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Orkes",
+   "website": "https://orkes.io",
+   "category": "Workflow orchestration harness",
+   "description": "Enterprise platform built on Netflix Conductor for orchestrating agentic workflows with human-in-the-loop and failure handling.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Prefect",
+   "website": "https://prefect.io",
+   "category": "Workflow orchestration harness",
+   "description": "Python workflow orchestration platform with ControlFlow for structuring agentic LLM workflows as observable, controllable tasks.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Flowise",
+   "website": "https://flowiseai.com",
+   "category": "Low-code agent builder",
+   "description": "Open-source visual builder for assembling agentic workflows, chatbots, and multi-agent systems by dragging nodes.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Langflow",
+   "website": "https://langflow.org",
+   "category": "Low-code agent builder",
+   "description": "Open-source visual IDE (backed by DataStax/IBM) for building and deploying agents and RAG pipelines as APIs or MCP servers.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Dify",
+   "website": "https://dify.ai",
+   "category": "Low-code agent platform",
+   "description": "Open-source LLMOps platform for visually building agentic workflows and AI apps, with plugin tools and self-hosting.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "n8n",
+   "website": "https://n8n.io",
+   "category": "Workflow automation + agents",
+   "description": "Source-available automation platform whose AI Agent nodes let teams embed autonomous, tool-using agents inside 500+ app workflows.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Zapier (Agents)",
+   "website": "https://zapier.com/agents",
+   "category": "Workflow automation + agents",
+   "description": "Zapier Agents are autonomous AI workers with access to 7000+ app integrations that act on triggers across a company's stack.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Gumloop",
+   "website": "https://gumloop.com",
+   "category": "Low-code agent builder",
+   "description": "Drag-and-drop platform for building AI-powered agentic automations connecting web scraping, documents, and SaaS tools.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Relay.app",
+   "website": "https://relay.app",
+   "category": "Workflow automation + agents",
+   "description": "AI-first automation builder combining agentic steps with human-in-the-loop approvals across business apps.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Lindy",
+   "website": "https://lindy.ai",
+   "category": "AI employee platform",
+   "description": "No-code platform for creating Lindies - autonomous AI employees that handle email, scheduling, CRM updates, phone calls, and outreach, including multi-agent Swarms for parallel task execution.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Relevance AI",
+   "website": "https://relevanceai.com",
+   "category": "AI workforce platform",
+   "description": "Platform for recruiting an AI workforce - building teams of specialized agents (like Bosh the sales agent) that collaborate on business processes.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Stack AI",
+   "website": "https://stack-ai.com",
+   "category": "Enterprise agent builder",
+   "description": "No-code platform for building and deploying enterprise-grade AI agents over internal data with governance controls.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Vellum",
+   "website": "https://vellum.ai",
+   "category": "Agent development platform",
+   "description": "Platform for building, evaluating, and deploying production agentic workflows with experimentation and observability.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Retool (Agents)",
+   "website": "https://retool.com",
+   "category": "Enterprise agent builder",
+   "description": "Internal-tools platform extended with Retool Agents for building autonomous workers that operate over business data, APIs, and human approval flows.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Superblocks",
+   "website": "https://superblocks.com",
+   "category": "Enterprise agent builder",
+   "description": "Enterprise platform with Clark, an AI agent system for generating secure internal apps and agentic automations.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Sema4.ai",
+   "website": "https://sema4.ai",
+   "category": "Enterprise agent platform",
+   "description": "Enterprise AI agent company (built on Robocorp automation) whose Work Room runbooks let business users run and supervise document-intelligence and workflow agents.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Beam AI",
+   "website": "https://beam.ai",
+   "category": "Agentic process automation",
+   "description": "Platform of self-learning AI agents for automating operations workflows in insurance, logistics, and back-office functions.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Ema",
+   "website": "https://ema.co",
+   "category": "Universal AI employee",
+   "description": "Agentic AI platform whose Personas act as universal AI employees, orchestrating 2T+ workflows across enterprise apps via its Agentic Fusion Engine.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Workato",
+   "website": "https://workato.com",
+   "category": "Enterprise automation + agents",
+   "description": "Enterprise orchestration platform with Workato Genie agents that autonomously execute cross-app business processes with governance.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Boomi",
+   "website": "https://boomi.com",
+   "category": "Enterprise automation + agents",
+   "description": "Integration platform with Boomi Agentstudio for designing, governing, and orchestrating AI agents at enterprise scale, including agent registry and control tower.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Salesforce (Agentforce)",
+   "website": "https://www.salesforce.com/agentforce/",
+   "category": "Enterprise agent platform",
+   "description": "Salesforce's digital-labor platform for building and deploying autonomous agents across sales, service, marketing, and commerce, grounded in CRM data via the Atlas reasoning engine.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "ServiceNow (AI Agents)",
+   "website": "https://www.servicenow.com/products/ai-agents.html",
+   "category": "Enterprise agent platform",
+   "description": "Thousands of prebuilt and custom AI agents on the Now Platform with AI Agent Orchestrator coordinating teams of agents across IT, HR, and customer workflows.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "SAP (Joule Agents)",
+   "website": "https://www.sap.com/products/artificial-intelligence/ai-agents.html",
+   "category": "Enterprise agent platform",
+   "description": "SAP's collaborative AI agents work across finance, supply chain, and HR processes, orchestrated by the Joule copilot over enterprise data.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "IBM (watsonx Orchestrate)",
+   "website": "https://www.ibm.com/products/watsonx-orchestrate",
+   "category": "Enterprise agent platform",
+   "description": "IBM's platform for building, integrating, and governing fleets of enterprise AI agents and assistants with multi-agent orchestration and Agentic AI governance.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Oracle (AI Agent Studio)",
+   "website": "https://www.oracle.com/applications/fusion-ai/ai-agents/",
+   "category": "Enterprise agent platform",
+   "description": "Agent platform embedded in Oracle Fusion Cloud Applications for creating, extending, and managing teams of role-based enterprise agents.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "UiPath",
+   "website": "https://uipath.com",
+   "category": "Agentic automation platform",
+   "description": "RPA leader turned agentic automation company - Agent Builder, Autopilot, and Maestro orchestrate AI agents, robots, and people in one controlled platform.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Automation Anywhere",
+   "website": "https://automationanywhere.com",
+   "category": "Agentic automation platform",
+   "description": "Agentic Process Automation system combining AI Agent Studio with enterprise orchestration to run autonomous agents alongside RPA bots.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Pegasystems",
+   "website": "https://pega.com",
+   "category": "Enterprise agent platform",
+   "description": "Pega Infinity's Agent Experience and Blueprint bring governed, workflow-centric agentic automation to enterprise case management.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Moveworks",
+   "website": "https://moveworks.com",
+   "category": "Enterprise agent (employee support)",
+   "description": "Agentic assistant (acquired by ServiceNow) that autonomously resolves employee IT and HR requests across the enterprise, with an agent marketplace and builder.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Aisera",
+   "website": "https://aisera.com",
+   "category": "Enterprise agent platform",
+   "description": "Agentic AI platform providing an AI workforce of domain agents for IT, HR, customer service, and operations with an orchestration copilot.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Kore.ai",
+   "website": "https://kore.ai",
+   "category": "Enterprise agent platform",
+   "description": "Agent platform for enterprises - AI for Work, AI for Service, and Agent Platform - to build, orchestrate, and govern custom agents at scale.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Cognigy",
+   "website": "https://cognigy.com",
+   "category": "Customer service agents",
+   "description": "Enterprise conversational and agentic AI platform (acquired by NiCE) deploying autonomous voice and chat AI Agents for customer service.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "SoundHound AI (Amelia)",
+   "website": "https://soundhound.com",
+   "category": "Enterprise agent platform",
+   "description": "Voice and conversational AI company whose Amelia 7 platform provides autonomous agentic AI employees for enterprises across industries.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Glean",
+   "website": "https://glean.com",
+   "category": "Enterprise agent platform",
+   "description": "Work AI platform whose Glean Agents let companies build and orchestrate agents grounded in all enterprise knowledge, with governance via Glean Protect.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Writer",
+   "website": "https://writer.com",
+   "category": "Enterprise agent platform",
+   "description": "Full-stack agentic AI platform - AI HQ - where enterprises build, activate, and supervise agents powered by Writer's Palmyra models.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Notion (AI Agents)",
+   "website": "https://notion.com",
+   "category": "Workspace agents",
+   "description": "Notion Agents autonomously search, create, and edit across workspaces, executing multi-step knowledge work on schedules or triggers.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "HubSpot (Breeze)",
+   "website": "https://hubspot.com",
+   "category": "CRM agents",
+   "description": "Breeze Agents automate prospecting, content, social, and customer service work natively inside HubSpot's CRM platform.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Google Cloud (Vertex AI Agent Builder / ADK)",
+   "website": "https://cloud.google.com/products/agent-builder",
+   "category": "Agent platform + framework",
+   "description": "Google Cloud's stack for building and scaling agents - the open-source Agent Development Kit (ADK), Agent2Agent (A2A) protocol, Agent Engine runtime, and Agentspace/Gemini Enterprise for employee-facing agent galleries.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Google DeepMind (Project Mariner)",
+   "website": "https://deepmind.google",
+   "category": "Computer-use agent",
+   "description": "Research-grade browser agent that autonomously navigates the web and completes multi-step tasks, feeding agentic capabilities into Gemini.",
+   "group": "Autonomous Agents"
+  },
+  {
+   "company_name": "NVIDIA (NeMo Agent Toolkit)",
+   "website": "https://developer.nvidia.com/nemo-agent-toolkit",
+   "category": "Agent framework + blueprints",
+   "description": "Open-source toolkit and AI-Q blueprints for building, profiling, and optimizing teams of agents across any framework on NVIDIA infrastructure.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Databricks (Agent Bricks)",
+   "website": "https://databricks.com",
+   "category": "Data agent platform",
+   "description": "Auto-optimized platform for building domain-specific agents over enterprise data, with Mosaic AI agent framework, evaluation, and governance.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Snowflake (Cortex Agents)",
+   "website": "https://snowflake.com",
+   "category": "Data agent platform",
+   "description": "Managed agentic service that plans and executes multi-step analysis across structured and unstructured enterprise data in Snowflake.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Cohere (North)",
+   "website": "https://cohere.com",
+   "category": "Enterprise agent platform",
+   "description": "Secure agents platform that deploys customizable AI workers over private enterprise data, optimized for regulated industries and on-prem.",
+   "group": "Enterprise Platforms"
+  },
+  {
+   "company_name": "Mistral AI (Agents API)",
+   "website": "https://mistral.ai",
+   "category": "Agent platform / models",
+   "description": "European AI lab whose Agents API and AI Studio provide built-in connectors, orchestration, and memory for building autonomous agents on Mistral models.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "AI21 Labs (Maestro)",
+   "website": "https://ai21.com",
+   "category": "Agent orchestration system",
+   "description": "Maestro is an AI planning and orchestration system that decomposes enterprise tasks and coordinates validated agent execution for reliability.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Manus (Butterfly Effect)",
+   "website": "https://manus.im",
+   "category": "General autonomous agent",
+   "description": "Viral general-purpose agent that autonomously executes complex tasks - research, coding, travel planning, data analysis - in its own cloud computer, including multi-agent Wide Research mode.",
+   "group": "Autonomous Agents"
+  },
+  {
+   "company_name": "Genspark",
+   "website": "https://genspark.ai",
+   "category": "General autonomous agent",
+   "description": "All-in-one AI workspace whose Super Agent uses a mixture-of-agents design to autonomously produce research, slides, calls, and sites.",
+   "group": "Autonomous Agents"
+  },
+  {
+   "company_name": "Perplexity",
+   "website": "https://perplexity.ai",
+   "category": "Agentic search / browser",
+   "description": "AI answer engine with agentic Deep Research, task automation, and the Comet agentic browser that acts on the web for users.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "H Company",
+   "website": "https://hcompany.ai",
+   "category": "Computer-use agent",
+   "description": "French AI lab building Runner H and Surfer H, autonomous web and computer agents driven by in-house vision-language action models.",
+   "group": "Autonomous Agents"
+  },
+  {
+   "company_name": "Reflection AI",
+   "website": "https://reflection.ai",
+   "category": "Autonomous coding agent",
+   "description": "Frontier lab (founded by ex-DeepMind researchers) building Asimov, an autonomous superintelligence effort focused on code research agents.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "HyperWrite",
+   "website": "https://hyperwriteai.com",
+   "category": "Personal AI agent",
+   "description": "Early personal AI agent company whose assistant operates the browser to complete tasks, and creator of the open-source Self-Operating Computer framework.",
+   "group": "Autonomous Agents"
+  },
+  {
+   "company_name": "General Agents",
+   "website": "https://generalagents.com",
+   "category": "Computer-use agent",
+   "description": "Builds Ace, a realtime computer autopilot trained to operate desktop applications directly via mouse and keyboard.",
+   "group": "Autonomous Agents"
+  },
+  {
+   "company_name": "Agent.ai",
+   "website": "https://agent.ai",
+   "category": "Agent marketplace",
+   "description": "Professional network and marketplace where users discover, hire, and build AI agents for business tasks.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Browser Use",
+   "website": "https://browser-use.com",
+   "category": "Browser agent framework",
+   "description": "Popular open-source framework that makes websites accessible to LLM agents, powering autonomous browsing, form-filling, and web workflows.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Browserbase",
+   "website": "https://browserbase.com",
+   "category": "Agent infrastructure (browsers)",
+   "description": "Headless browser infrastructure for AI agents, plus the open-source Stagehand framework and Director for natural-language browser automation.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Skyvern",
+   "website": "https://skyvern.com",
+   "category": "Browser agent",
+   "description": "Open-source agent that automates browser-based workflows using LLMs and computer vision, resilient to website layout changes.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Airtop",
+   "website": "https://airtop.ai",
+   "category": "Agent infrastructure (browsers)",
+   "description": "Cloud browsers with natural-language control APIs so AI agents can browse, extract, and act on the live web at scale, including logged-in sessions.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Steel",
+   "website": "https://steel.dev",
+   "category": "Agent infrastructure (browsers)",
+   "description": "Open-source browser API purpose-built for AI agents to control fleets of cloud browser sessions with anti-detection and session reuse.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Hyperbrowser",
+   "website": "https://hyperbrowser.ai",
+   "category": "Agent infrastructure (browsers)",
+   "description": "Serverless headless browser platform for AI agents with stealth, captcha handling, and computer-use agent APIs.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Emergence AI",
+   "website": "https://emergence.ai",
+   "category": "Multi-agent orchestration",
+   "description": "Enterprise lab building CRAFT and Agent E - systems where orchestrator agents autonomously create and coordinate new agents for data and web work.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "TinyFish",
+   "website": "https://tinyfish.ai",
+   "category": "Web agents at scale",
+   "description": "Enterprise web agents that execute high-volume monitoring, extraction, and transaction workflows across the open web.",
+   "group": "Autonomous Agents"
+  },
+  {
+   "company_name": "Scrapybara",
+   "website": "https://scrapybara.com",
+   "category": "Agent infrastructure (computer use)",
+   "description": "Hosted virtual desktops and unified APIs for running computer-use agents (Claude, OpenAI CUA) at scale.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Composio",
+   "website": "https://composio.dev",
+   "category": "Agent tooling platform",
+   "description": "Integration and skills layer giving agents authenticated access to 500+ SaaS tools via SDKs and MCP, with managed auth.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Arcade",
+   "website": "https://arcade.dev",
+   "category": "Agent tooling platform",
+   "description": "Tool-calling platform that lets agents securely act on users' behalf - email, calendars, SaaS - with delegated OAuth and an MCP runtime.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Firecrawl",
+   "website": "https://firecrawl.dev",
+   "category": "Agent infrastructure (web data)",
+   "description": "API that crawls and converts any website into clean, LLM-ready data; a standard retrieval tool inside agent stacks.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Tavily",
+   "website": "https://tavily.com",
+   "category": "Agent infrastructure (search)",
+   "description": "Real-time web search, extract, and crawl API purpose-built as the connective layer between LLM agents and the internet.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Exa",
+   "website": "https://exa.ai",
+   "category": "Agent infrastructure (search)",
+   "description": "Neural web search engine and API (Websets, deep research) designed to serve as the search layer for AI agents.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Zep",
+   "website": "https://getzep.com",
+   "category": "Agent infrastructure (memory)",
+   "description": "Context engineering platform with temporal knowledge graphs providing long-term memory for production agents.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Mem0",
+   "website": "https://mem0.ai",
+   "category": "Agent infrastructure (memory)",
+   "description": "Open-source universal memory layer that lets AI agents remember users and context across sessions and applications.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Toolhouse",
+   "website": "https://toolhouse.ai",
+   "category": "Agent infrastructure (tools)",
+   "description": "Backend-as-a-service for deploying agents with a cloud of pre-hosted tools (RAG, search, code execution) in a few lines of code.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Agentuity",
+   "website": "https://agentuity.com",
+   "category": "Agent cloud platform",
+   "description": "Agent-native cloud for deploying, running, and scaling autonomous agents from any framework with built-in observability.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Blaxel",
+   "website": "https://blaxel.ai",
+   "category": "Agent cloud platform",
+   "description": "Purpose-built infrastructure cloud - sandboxes, serverless runtimes, observability - for hosting swarms of AI agents.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "LiteLLM",
+   "website": "https://litellm.ai",
+   "category": "LLM gateway harness",
+   "description": "Open-source gateway that standardizes 100+ LLM providers behind one API with cost tracking, guardrails, and rate limits for agent fleets.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Portkey",
+   "website": "https://portkey.ai",
+   "category": "LLM gateway / control panel",
+   "description": "AI gateway and control panel providing routing, guardrails, caching, and governance for production LLM and agent traffic.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "OpenRouter",
+   "website": "https://openrouter.ai",
+   "category": "LLM gateway",
+   "description": "Unified API marketplace routing requests across hundreds of models, commonly used as the model layer for agent harnesses.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "AgentOps",
+   "website": "https://agentops.ai",
+   "category": "Agent observability harness",
+   "description": "Observability and debugging platform purpose-built for AI agents - session replays, cost tracking, and evals across 400+ frameworks.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Langfuse",
+   "website": "https://langfuse.com",
+   "category": "Agent observability harness",
+   "description": "Popular open-source LLM engineering platform for tracing, evaluating, and debugging agentic applications.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Arize AI",
+   "website": "https://arize.com",
+   "category": "Agent observability harness",
+   "description": "AI engineering platform (and open-source Phoenix) for tracing, evaluating, and monitoring LLM agents in development and production.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Braintrust",
+   "website": "https://braintrust.dev",
+   "category": "Agent evals harness",
+   "description": "End-to-end platform for evaluating, logging, and iterating on LLM agents, used by AI-forward product teams.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Galileo",
+   "website": "https://galileo.ai",
+   "category": "Agent evals / reliability harness",
+   "description": "Evaluation and observability platform with guardrail metrics for shipping reliable, hallucination-resistant agents.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Patronus AI",
+   "website": "https://patronus.ai",
+   "category": "Agent evals harness",
+   "description": "Automated evaluation and guardrails platform, including Percival, an agent that debugs other AI agents' failure traces.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Weights & Biases (Weave)",
+   "website": "https://wandb.ai",
+   "category": "Agent observability harness",
+   "description": "W&B Weave instruments, evaluates, and monitors agentic LLM applications alongside the industry-standard ML experiment platform.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Helicone",
+   "website": "https://helicone.ai",
+   "category": "LLM observability harness",
+   "description": "Open-source observability gateway logging agent LLM traffic with cost, latency, and prompt analytics.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Coval",
+   "website": "https://coval.dev",
+   "category": "Agent simulation / evals",
+   "description": "Simulation and evaluation platform that tests voice and chat agents with thousands of synthetic scenarios before production.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Lakera",
+   "website": "https://lakera.ai",
+   "category": "Agent security guardrails",
+   "description": "Real-time GenAI security platform (acquired by Check Point) guarding agents against prompt injection and data leakage.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Zenity",
+   "website": "https://zenity.io",
+   "category": "Agent security & governance",
+   "description": "Security posture and governance platform for enterprise AI agents and low-code automations across Copilot, Agentforce, and custom stacks.",
+   "group": "Observability & Evals"
+  },
+  {
+   "company_name": "Sierra",
+   "website": "https://sierra.ai",
+   "category": "Customer experience agents",
+   "description": "Conversational agent platform from Bret Taylor and Clay Bavor that deploys empathetic, action-taking customer agents over phone and chat.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Decagon",
+   "website": "https://decagon.ai",
+   "category": "Customer experience agents",
+   "description": "Enterprise AI agents for customer support that resolve complex issues end-to-end across chat, email, and voice.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Intercom (Fin)",
+   "website": "https://fin.ai",
+   "category": "Customer support agent",
+   "description": "Fin resolves customer conversations autonomously across channels and is billed per resolution rather than per seat.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Ada",
+   "website": "https://ada.cx",
+   "category": "Customer support agents",
+   "description": "AI customer service platform whose AI Agent autonomously resolves inquiries across messaging, email, voice, and SMS.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Forethought",
+   "website": "https://forethought.ai",
+   "category": "Customer support agents",
+   "description": "Agentic AI for customer support - autonomous resolution, triage, and assist across the full ticket lifecycle.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Siena AI",
+   "website": "https://siena.cx",
+   "category": "Commerce support agents",
+   "description": "Empathic AI customer service agents purpose-built for ecommerce brands across chat, email, and social.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Cresta",
+   "website": "https://cresta.com",
+   "category": "Contact center agents",
+   "description": "Contact center AI with virtual agents and real-time agent-assist trained on a company's own top-performer conversations.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "ASAPP",
+   "website": "https://asapp.com",
+   "category": "Contact center agents",
+   "description": "GenerativeAgent automates complex contact-center conversations over voice and chat for airlines, telcos, and banks.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "Observe.AI",
+   "website": "https://observe.ai",
+   "category": "Contact center agents",
+   "description": "Conversation intelligence platform with VoiceAI agents that autonomously handle routine customer calls.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "Parloa",
+   "website": "https://parloa.com",
+   "category": "Voice customer agents",
+   "description": "Enterprise Agent Management Platform for lifelike voice AI agents handling customer service at telco/insurer scale.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "PolyAI",
+   "website": "https://poly.ai",
+   "category": "Voice customer agents",
+   "description": "Enterprise voice assistants that hold natural phone conversations and resolve calls for banks, hotels, and utilities.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "Replicant",
+   "website": "https://replicant.com",
+   "category": "Voice customer agents",
+   "description": "Conversational AI that autonomously resolves customer service calls with a Thinking Machine voice agent stack.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "Gradient Labs",
+   "website": "https://gradient-labs.ai",
+   "category": "Regulated-industry support agents",
+   "description": "AI agent (Otto) that handles complex customer operations for banks and fintechs with compliance-grade procedure following.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Crescendo",
+   "website": "https://crescendo.ai",
+   "category": "CX agents + human blend",
+   "description": "Augmented-AI customer experience provider blending autonomous AI agents with human experts under one outcome-based service.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Zendesk (AI Agents)",
+   "website": "https://zendesk.com",
+   "category": "Customer support agents",
+   "description": "Zendesk Resolution Platform provides autonomous AI agents (via the Ultimate acquisition) that resolve tickets across channels.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Vapi",
+   "website": "https://vapi.ai",
+   "category": "Voice agent platform",
+   "description": "Developer platform for building, testing, and deploying realtime voice AI agents at scale with sub-second latency.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "Retell AI",
+   "website": "https://retellai.com",
+   "category": "Voice agent platform",
+   "description": "Platform for building production phone-call agents with conversation flows, batch calling, and PSTN/SIP integration.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "Bland",
+   "website": "https://bland.ai",
+   "category": "Voice agent platform",
+   "description": "Enterprise phone-calling agents - self-hosted, end-to-end infrastructure for automated inbound and outbound calls.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "Synthflow",
+   "website": "https://synthflow.ai",
+   "category": "Voice agent platform",
+   "description": "No-code platform for white-label voice AI agents used by agencies and enterprises for calls, scheduling, and support.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "ElevenLabs (Agents Platform)",
+   "website": "https://elevenlabs.io",
+   "category": "Voice agent platform",
+   "description": "Leading AI audio company whose Agents Platform builds multimodal conversational agents with best-in-class voices.",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "LiveKit",
+   "website": "https://livekit.io",
+   "category": "Voice agent infrastructure",
+   "description": "Open-source realtime infrastructure and Agents framework powering production voice AI (including large-scale assistant deployments).",
+   "group": "Voice Agents"
+  },
+  {
+   "company_name": "Daily (Pipecat)",
+   "website": "https://pipecat.ai",
+   "category": "Voice agent framework",
+   "description": "Open-source Python framework for building realtime voice and multimodal conversational agents with any model stack.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "11x",
+   "website": "https://11x.ai",
+   "category": "Sales agents (AI SDR)",
+   "description": "Digital workers for go-to-market - Alice the AI SDR and Julian the voice agent - that autonomously prospect and book meetings.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Artisan",
+   "website": "https://artisan.co",
+   "category": "Sales agents (AI SDR)",
+   "description": "AI employee platform led by Ava, an AI BDR that automates the entire outbound sales pipeline end-to-end.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "AiSDR",
+   "website": "https://aisdr.com",
+   "category": "Sales agents (AI SDR)",
+   "description": "AI sales outreach agent that runs personalized multi-channel campaigns and books meetings autonomously.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Regie.ai",
+   "website": "https://regie.ai",
+   "category": "Sales agents (prospecting)",
+   "description": "Agentic prospecting platform whose AI agents autonomously prioritize, personalize, and execute sales engagement.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Qualified (Piper)",
+   "website": "https://qualified.com",
+   "category": "Sales agents (inbound)",
+   "description": "Piper the AI SDR autonomously engages website visitors, qualifies pipeline, and books meetings for revenue teams.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Clay",
+   "website": "https://clay.com",
+   "category": "GTM data agents",
+   "description": "GTM development environment whose Claygent research agents autonomously enrich and act on prospect data across 130+ sources.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Unify",
+   "website": "https://unifygtm.com",
+   "category": "GTM agents",
+   "description": "Warm-outbound platform using AI agents for account research, intent detection, and personalized sequencing.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Copy.ai",
+   "website": "https://copy.ai",
+   "category": "GTM agent platform",
+   "description": "GTM AI platform that replaces point solutions with agentic workflows for content, prospecting, and account intelligence.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "Jasper",
+   "website": "https://jasper.ai",
+   "category": "Marketing agents",
+   "description": "Marketing AI platform with purpose-built agents for campaigns, SEO, and brand-governed content at enterprise scale.",
+   "group": "Sales & Support"
+  },
+  {
+   "company_name": "XBOW",
+   "website": "https://xbow.com",
+   "category": "Offensive security agents",
+   "description": "Autonomous penetration-testing agent that discovers and validates exploits, topping HackerOne leaderboards.",
+   "group": "Security Agents"
+  },
+  {
+   "company_name": "Horizon3.ai",
+   "website": "https://horizon3.ai",
+   "category": "Offensive security agents",
+   "description": "NodeZero autonomously attacks networks like a real adversary to find and help fix exploitable weaknesses continuously.",
+   "group": "Security Agents"
+  },
+  {
+   "company_name": "Dropzone AI",
+   "website": "https://dropzone.ai",
+   "category": "Security operations agents",
+   "description": "AI SOC analyst that autonomously investigates every security alert 24/7, producing decision-ready reports.",
+   "group": "Security Agents"
+  },
+  {
+   "company_name": "Prophet Security",
+   "website": "https://prophetsecurity.ai",
+   "category": "Security operations agents",
+   "description": "Agentic AI SOC platform that autonomously triages, investigates, and responds to alerts across the security stack.",
+   "group": "Security Agents"
+  },
+  {
+   "company_name": "7AI",
+   "website": "https://7ai.com",
+   "category": "Security agent swarm",
+   "description": "Agentic security platform (founded by Cybereason founders, acquired by Detectify) where swarms of specialized agents autonomously investigate threats.",
+   "group": "Frameworks & Swarms"
+  },
+  {
+   "company_name": "Simbian",
+   "website": "https://simbian.ai",
+   "category": "Security operations agents",
+   "description": "AI agents for the SOC that handle alert triage, threat hunting, and detection engineering with human oversight.",
+   "group": "Security Agents"
+  },
+  {
+   "company_name": "Torq",
+   "website": "https://torq.io",
+   "category": "Security hyperautomation + agents",
+   "description": "No-code security hyperautomation platform whose HyperSOC and Socrates agents autonomously remediate SOC cases.",
+   "group": "Security Agents"
+  },
+  {
+   "company_name": "Tines",
+   "website": "https://tines.com",
+   "category": "Workflow + security agents",
+   "description": "Smart, secure workflow platform whose Workbench pairs chat agents with private, auditable automation for security teams.",
+   "group": "Security Agents"
+  },
+  {
+   "company_name": "Intezer",
+   "website": "https://intezer.com",
+   "category": "Security operations agents",
+   "description": "Autonomous SOC platform that triages alerts, reverse-engineers files, and escalates only confirmed serious threats.",
+   "group": "Security Agents"
+  },
+  {
+   "company_name": "Harvey",
+   "website": "https://harvey.ai",
+   "category": "Legal agents",
+   "description": "Domain-specific AI agents and workflows for elite law firms - drafting, diligence, and multi-step legal work product.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Norm Ai",
+   "website": "https://norm.ai",
+   "category": "Regulatory compliance agents",
+   "description": "Converts regulations into computational Regulatory AI Agents that check business content and actions for compliance.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Thomson Reuters (CoCounsel)",
+   "website": "https://thomsonreuters.com",
+   "category": "Legal agents",
+   "description": "CoCounsel, the professional-grade AI legal assistant, executes document review, research, and drafting skills for lawyers.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Hebbia",
+   "website": "https://hebbia.ai",
+   "category": "Financial research agents",
+   "description": "Matrix platform runs agentic analysis across thousands of documents for asset managers, banks, and law firms.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Rogo",
+   "website": "https://rogo.ai",
+   "category": "Financial research agents",
+   "description": "Secure agentic AI analyst for investment banks and private equity, automating research, comps, and deal workflows.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Auquan",
+   "website": "https://auquan.com",
+   "category": "Financial deep-work agents",
+   "description": "AI agents that autonomously complete end-to-end knowledge work - risk monitoring, due diligence, sustainability reporting - for financial institutions.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Basis",
+   "website": "https://getbasis.ai",
+   "category": "Accounting agents",
+   "description": "AI agents that work inside accounting firms' existing systems to execute bookkeeping, reconciliation, and close workflows.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Hippocratic AI",
+   "website": "https://hippocraticai.com",
+   "category": "Healthcare agents",
+   "description": "Safety-focused generative agents for non-diagnostic patient-facing healthcare tasks, with a no-code Agent Trainer for clinicians.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Tennr",
+   "website": "https://tennr.com",
+   "category": "Healthcare operations agents",
+   "description": "RelayOS agents automate patient referrals, fax intake, and eligibility work for healthcare providers.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Notable",
+   "website": "https://notablehealth.com",
+   "category": "Healthcare operations agents",
+   "description": "Deploys AI agents across registration, scheduling, authorizations, and documentation for health systems.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Qventus",
+   "website": "https://qventus.com",
+   "category": "Healthcare operations agents",
+   "description": "AI operational assistants that autonomously optimize hospital patient flow, OR scheduling, and discharge planning.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Resolve AI",
+   "website": "https://resolve.ai",
+   "category": "AI SRE agents",
+   "description": "Production engineer agents (from Sourcegraph/OpenAI alumni) that autonomously investigate alerts, find root causes, and remediate incidents.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Cleric",
+   "website": "https://cleric.io",
+   "category": "AI SRE agents",
+   "description": "Autonomous AI SRE teammate that diagnoses production issues in Kubernetes environments without human runbooks.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Traversal",
+   "website": "https://traversal.com",
+   "category": "AI SRE agents",
+   "description": "AI SRE agents that perform causal troubleshooting across observability stacks, compressing incident RCA from hours to minutes.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Kubiya",
+   "website": "https://kubiya.ai",
+   "category": "DevOps agents",
+   "description": "Agentic automation platform where DevOps teams deploy conversational AI teammates to run infrastructure operations safely.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Julius AI",
+   "website": "https://julius.ai",
+   "category": "Data analysis agent",
+   "description": "AI data analyst that writes and executes code to analyze datasets, produce visualizations, and answer questions autonomously.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Numbers Station",
+   "website": "https://numbersstation.ai",
+   "category": "Data analysis agents",
+   "description": "Enterprise data agents over the modern data stack, turning natural-language questions into governed analytics work.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "TextQL",
+   "website": "https://textql.com",
+   "category": "Data analysis agents",
+   "description": "Ana, a virtual data analyst agent that joins business context with warehouses and BI to answer enterprise data questions.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Hex",
+   "website": "https://hex.tech",
+   "category": "Data science agents",
+   "description": "Collaborative analytics workspace whose Notebook Agent autonomously writes SQL and Python and builds analyses.",
+   "group": "Vertical Agents"
+  },
+  {
+   "company_name": "Momentic",
+   "website": "https://momentic.ai",
+   "category": "QA testing agents",
+   "description": "AI agents for end-to-end software testing that author, run, and self-heal UI tests from plain-English descriptions.",
+   "group": "Coding"
+  },
+  {
+   "company_name": "Fetch.ai",
+   "website": "https://fetch.ai",
+   "category": "Decentralized agent network",
+   "description": "Open platform (uAgents, Agentverse, ASI:One) for building and discovering autonomous agents that transact in a decentralized economy; co-founder of the Artificial Superintelligence Alliance.",
+   "group": "Decentralized"
+  },
+  {
+   "company_name": "SingularityNET",
+   "website": "https://singularitynet.io",
+   "category": "Decentralized agent network",
+   "description": "Decentralized AI marketplace and research foundation building an open network where AI agents offer and consume services.",
+   "group": "Decentralized"
+  },
+  {
+   "company_name": "Olas",
+   "website": "https://olas.network",
+   "category": "Decentralized agent network",
+   "description": "Protocol for co-owned autonomous agent economies - Pearl app store runs sovereign agents that act on-chain for their owners.",
+   "group": "Decentralized"
+  },
+  {
+   "company_name": "Virtuals Protocol",
+   "website": "https://virtuals.io",
+   "category": "Decentralized agent network",
+   "description": "Society of AI agents - a protocol for launching tokenized autonomous agents and an Agent Commerce Protocol for agent-to-agent trade.",
+   "group": "Decentralized"
+  },
+  {
+   "company_name": "Coinbase (AgentKit / x402)",
+   "website": "https://www.coinbase.com/developer-platform",
+   "category": "Agent payments infrastructure",
+   "description": "Developer toolkit giving AI agents crypto wallets and payment rails (AgentKit, x402) so autonomous workers can transact.",
+   "group": "Infrastructure"
+  },
+  {
+   "company_name": "Skyfire",
+   "website": "https://skyfire.xyz",
+   "category": "Agent payments infrastructure",
+   "description": "Payment network enabling AI agents to hold funds and pay for services, data, and APIs autonomously with spend controls.",
+   "group": "Infrastructure"
+  }
+ ]
+}
